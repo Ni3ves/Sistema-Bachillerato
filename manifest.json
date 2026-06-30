@@ -1,0 +1,14 @@
+{
+  "name": "Sistema de Bachillerato - Registro de Alumnos",
+  "short_name": "Bachillerato",
+  "description": "PWA para registrar datos del alumno, tutor y escuela.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#235789",
+  "orientation": "portrait-primary",
+  "lang": "es-MX",
+  "categories": ["education", "productivity"],
+  "icons": []
+}
